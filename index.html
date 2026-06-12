@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f1c16" />
+  <title>The LuckeySystems Foundation — In Formation</title>
+  <meta name="description" content="The LuckeySystems Foundation will be the permanent steward of the Athena open-source ecosystem. It doesn't exist yet — this page is the vision it will be built from, published in the open so it can be held to it." />
+  <meta property="og:title" content="The LuckeySystems Foundation — In Formation" />
+  <meta property="og:description" content="A foundation, before the foundation: the public commitment to keep the Athena ecosystem open, local-first, and maintained — independent of any one company, cloud, or person." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/athena-icon-32.png" />
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/athena-icon-128.png" />
+  <link rel="apple-touch-icon" href="assets/athena-app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ fixed atmosphere layers ============ -->
+  <div class="atmo atmo-grain" aria-hidden="true"></div>
+  <div class="atmo atmo-constellation" aria-hidden="true">
+    <svg viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice">
+      <g class="const-lines" stroke="currentColor" stroke-width="1" opacity=".35">
+        <path d="M180 140 L460 90 L820 210 L1180 120 M460 90 L380 420 L820 210 M380 420 L160 640 L640 760 L1080 560 L1180 120 M640 760 L820 210 M1080 560 L1240 780" fill="none"/>
+      </g>
+      <g class="const-marks" fill="none" stroke="currentColor" stroke-linecap="round">
+        <g transform="translate(180 140) scale(.16)"><use href="#ast"/></g>
+        <g transform="translate(460 90) scale(.26) rotate(14)"><use href="#ast"/></g>
+        <g transform="translate(820 210) scale(.42) rotate(-9)"><use href="#ast"/></g>
+        <g transform="translate(1180 120) scale(.2)"><use href="#ast"/></g>
+        <g transform="translate(380 420) scale(.22) rotate(30)"><use href="#ast"/></g>
+        <g transform="translate(160 640) scale(.3) rotate(-20)"><use href="#ast"/></g>
+        <g transform="translate(640 760) scale(.18)"><use href="#ast"/></g>
+        <g transform="translate(1080 560) scale(.34) rotate(8)"><use href="#ast"/></g>
+        <g transform="translate(1240 780) scale(.14)"><use href="#ast"/></g>
+      </g>
+    </svg>
+  </div>
+
+  <!-- shared symbol: the Athena asterisk, centered on origin -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="ast" stroke-width="28">
+        <line x1="0" y1="-34" x2="0" y2="-86"/>
+        <line x1="0" y1="34" x2="0" y2="86"/>
+        <line x1="29.4" y1="-17" x2="74.5" y2="-43"/>
+        <line x1="29.4" y1="17" x2="74.5" y2="43"/>
+        <line x1="-29.4" y1="-17" x2="-74.5" y2="-43"/>
+        <line x1="-29.4" y1="17" x2="-74.5" y2="43"/>
+      </g>
+    </defs>
+  </svg>
+
+  <div class="frame">
+
+    <!-- ============ header ============ -->
+    <header class="site-header reveal">
+      <a class="brand" href="#top" aria-label="Foundation home">
+        <svg class="brand-mark" viewBox="-110 -110 220 220" aria-hidden="true"><g stroke="currentColor" stroke-linecap="round"><use href="#ast"/></g></svg>
+        <span class="brand-name">FOUNDATION</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#why"><span class="nav-label">WHY</span><span class="cursor" aria-hidden="true"></span></a>
+        <a href="#charter"><span class="nav-label">DRAFT CHARTER</span><span class="cursor" aria-hidden="true"></span></a>
+        <a href="#goal"><span class="nav-label">FIRST GOAL</span><span class="cursor" aria-hidden="true"></span></a>
+        <a href="#road"><span class="nav-label">THE ROAD</span><span class="cursor" aria-hidden="true"></span></a>
+        <a href="#answers"><span class="nav-label">PLAIN ANSWERS</span><span class="cursor" aria-hidden="true"></span></a>
+      </nav>
+      <div class="header-meta">
+        <a class="px-label home-link" href="https://luckeysystems.com">LUCKEYSYSTEMS.COM&nbsp;↗</a>
+        <a class="gh-link" href="https://github.com/luckeyfaraday" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        </a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">MENU</button>
+    </header>
+
+    <!-- ============ hero ============ -->
+    <main id="top">
+      <section class="hero">
+        <span class="stamp" aria-hidden="true">IN&nbsp;FORMATION</span>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="px-label gold-tag reveal">✳ STATUS: IN FORMATION · NOT YET INCORPORATED · A PUBLIC COMMITMENT</p>
+            <h1 class="reveal d1">
+              A FOUNDATION,<br />
+              BEFORE THE <em>FOUNDATION<span class="gold">.</span></em>
+            </h1>
+            <p class="hero-sub reveal d2">
+              The <strong>LuckeySystems Foundation</strong> will be the permanent steward of
+              the <a href="https://luckeysystems.com">Athena ecosystem</a> — the entity that
+              holds the repositories and marks in trust so the tools stay open, local&#8209;first,
+              and maintained, independent of any one company, cloud, or person.
+            </p>
+            <p class="hero-sub reveal d2">
+              <strong>It does not exist yet.</strong> There is no legal entity, no board, no
+              bank account — only the intention, written down before it was convenient.
+              This page is the vision the foundation will be built from, and the public
+              record it will be held to.
+            </p>
+            <div class="hero-actions reveal d3">
+              <a class="btn-solid" href="#charter">READ THE DRAFT CHARTER&nbsp;↓</a>
+              <span class="px-label hero-seal">WORDS FIRST ✳ PAPERWORK NEXT</span>
+            </div>
+          </div>
+          <div class="hero-figure reveal d2" aria-hidden="true">
+            <div class="spec-plate">
+              <svg class="plate-mark" viewBox="-130 -130 260 260"><g stroke="currentColor" stroke-linecap="round"><use href="#ast"/></g></svg>
+              <div class="plate-rule"></div>
+              <dl class="plate-data">
+                <div><dt>FIG.</dt><dd>001 — DEED OF INTENT</dd></div>
+                <div><dt>STATUS</dt><dd class="gold">IN FORMATION</dd></div>
+                <div><dt>LEGAL ENTITY</dt><dd>NONE — YET</dd></div>
+                <div><dt>CHARTER</dt><dd>DRAFT v0.1</dd></div>
+                <div><dt>ASSETS IN TRUST</dt><dd>0 — BY DESIGN, FOR NOW</dd></div>
+                <div><dt>FIRST GOAL</dt><dd class="gold">$10,000 — SETUP FUND</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ticker ============ -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>IN FORMATION&ensp;✳&ensp;DRAFT CHARTER v0.1&ensp;✳&ensp;NO ENTITY YET&ensp;✳&ensp;FIRST GOAL: $10,000 SETUP FUND&ensp;✳&ensp;KEEP IT OPEN&ensp;✳&ensp;GUARD LOCAL-FIRST&ensp;✳&ensp;FUND THE WORK&ensp;✳&ensp;GROW THE BENCH&ensp;✳&ensp;WRITTEN IN PUBLIC, ON PURPOSE&ensp;✳&ensp;</span>
+          <span>IN FORMATION&ensp;✳&ensp;DRAFT CHARTER v0.1&ensp;✳&ensp;NO ENTITY YET&ensp;✳&ensp;FIRST GOAL: $10,000 SETUP FUND&ensp;✳&ensp;KEEP IT OPEN&ensp;✳&ensp;GUARD LOCAL-FIRST&ensp;✳&ensp;FUND THE WORK&ensp;✳&ensp;GROW THE BENCH&ensp;✳&ensp;WRITTEN IN PUBLIC, ON PURPOSE&ensp;✳&ensp;</span>
+        </div>
+      </div>
+
+      <!-- ============ why ============ -->
+      <section id="why" class="section">
+        <div class="section-head">
+          <span class="px-label">THE CASE FOR A STEWARD</span>
+          <span class="px-label dim">FIG. 002 — HOW GOOD TOOLS DIE</span>
+        </div>
+        <p class="section-lead scroll-reveal">Open-source tools rarely die of bad code.
+        They die of everything around the code — and a foundation is how software
+        survives its own origin story.</p>
+        <div class="why-grid">
+          <div class="why-cell scroll-reveal">
+            <span class="why-num">I.</span>
+            <h4>THE ACQUISITION</h4>
+            <p>A company buys the maintainer, the roadmap quietly bends toward the buyer,
+            and the open core calcifies while the good parts move behind a login. The
+            foundation will hold the repositories and marks so there is nothing to buy.</p>
+          </div>
+          <div class="why-cell scroll-reveal">
+            <span class="why-num">II.</span>
+            <h4>THE BAD YEAR</h4>
+            <p>One person carries the project, then life happens — a job, a move, a
+            burnout. Issues pile up, releases stop, and forks scatter. Stewardship means
+            the bus factor is a succession plan, not a eulogy.</p>
+          </div>
+          <div class="why-cell scroll-reveal">
+            <span class="why-num">III.</span>
+            <h4>THE SUNSET EMAIL</h4>
+            <p>"We're sunsetting the service you depend on. You have 90 days." Athena's
+            tools are local-first precisely so there is no plug to pull — and the
+            foundation's job is to keep that constitutional, forever.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ draft charter ============ -->
+      <section id="charter" class="section charter-section">
+        <div class="section-head">
+          <span class="px-label">THE DRAFT CHARTER</span>
+          <span class="px-label dim">FIG. 003 — v0.1 · SUBJECT TO PUBLIC REVISION</span>
+        </div>
+        <p class="section-lead scroll-reveal">Four articles, written before the paperwork
+        so the paperwork can't soften them. Until the day they are signed into a real
+        charter, they live here in the open — argue with them, improve them, hold the
+        eventual foundation to them.</p>
+        <div class="charter scroll-reveal" aria-label="Draft foundation charter">
+          <span class="draft-stamp" aria-hidden="true">DRAFT</span>
+          <div class="charter-cell">
+            <span class="ch-num">A.</span>
+            <h4>KEEP IT OPEN</h4>
+            <p>Every Athena project ships under the MIT license, permanently. The
+            foundation will hold the repositories and marks so no buyout or rug-pull can
+            ever close the source behind you.</p>
+          </div>
+          <div class="charter-cell">
+            <span class="ch-num">B.</span>
+            <h4>GUARD LOCAL-FIRST</h4>
+            <p>Local-first is constitutional, not a feature flag. Anything that requires
+            a cloud account, a subscription, or telemetry to function does not ship in
+            an Athena core tool.</p>
+          </div>
+          <div class="charter-cell">
+            <span class="ch-num">C.</span>
+            <h4>FUND THE WORK</h4>
+            <p>Contributions go where the work is: maintainer time, CI runners, release
+            infrastructure, and code-signing certificates — published in the open like
+            everything else.</p>
+          </div>
+          <div class="charter-cell">
+            <span class="ch-num">D.</span>
+            <h4>GROW THE BENCH</h4>
+            <p>The ecosystem outgrows its founder by design. The foundation mentors new
+            contributors and adopts tools that share the charter, so the workshop keeps
+            getting bigger.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ first goal ============ -->
+      <section id="goal" class="section">
+        <div class="section-head">
+          <span class="px-label">THE FIRST GOAL</span>
+          <span class="px-label dim">FIG. 004 — SETUP FUND · LEDGER OPENS WITH THE BOOKS</span>
+        </div>
+        <div class="goal-wrap scroll-reveal">
+          <div class="goal-headline">
+            <span class="goal-amount"><span class="gold">$</span>10,000</span>
+            <span class="goal-label px-label">GOAL 001 ✳ FOUNDATION SETUP FUND</span>
+          </div>
+          <div class="goal-bar" role="img" aria-label="Fundraising progress: $0 raised of $10,000 goal">
+            <span class="goal-fill" data-goal-fill></span>
+          </div>
+          <div class="goal-bar-meta px-label">
+            <span class="raised" data-goal-raised>$0 RAISED</span>
+            <span data-goal-pct>0% OF $10,000</span>
+          </div>
+          <p class="goal-copy">The foundation's first goal is to raise
+          <strong>$10,000 — the money it takes to bring the foundation itself into
+          existence.</strong> Every dollar goes to setup, and the moment funds can be
+          received, every dollar gets a public ledger line. Nothing is collected until
+          a proper, accountable channel exists — the gauge above starts at zero and
+          moves in the open.</p>
+          <div class="goal-lines">
+            <div class="goal-line">
+              <span class="px-label">01 · INCORPORATION</span>
+              <p>Formation and state filing fees for the legal entity, with the draft
+              charter baked into its governing documents.</p>
+            </div>
+            <div class="goal-line">
+              <span class="px-label">02 · LEGAL COUNSEL</span>
+              <p>A lawyer's hours to harden the four articles into bylaws that survive
+              contact with the real world.</p>
+            </div>
+            <div class="goal-line">
+              <span class="px-label">03 · COMPLIANCE BASICS</span>
+              <p>Registered agent, accounting setup, and the unglamorous paperwork of
+              being a real organization.</p>
+            </div>
+            <div class="goal-line">
+              <span class="px-label">04 · FIRST-YEAR OPS</span>
+              <p>The minimum infrastructure to operate transparently: banking, the open
+              ledger, and release signing.</p>
+            </div>
+          </div>
+          <div class="goal-foot">
+            <span class="px-label">CONTRIBUTION CHANNEL: ANNOUNCED HERE WHEN IT OPENS</span>
+            <span class="px-label">EVERY LINE PUBLISHED ✳ NOTHING COLLECTED IN THE DARK</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ the road ============ -->
+      <section id="road" class="section">
+        <div class="section-head">
+          <span class="px-label">THE ROAD TO EXISTING</span>
+          <span class="px-label dim">FIG. 005 — MILESTONES, IN ORDER</span>
+        </div>
+        <ol class="road" aria-label="Roadmap to establishing the foundation">
+          <li class="road-step is-done scroll-reveal">
+            <span class="road-status px-label">● DONE</span>
+            <span class="road-num">01</span>
+            <div class="road-body">
+              <h4>PUBLISH THE VISION</h4>
+              <p>Write the intention down in public, before there is anything to gain
+              from it. You are reading this milestone.</p>
+            </div>
+          </li>
+          <li class="road-step is-now scroll-reveal">
+            <span class="road-status px-label">◐ IN PROGRESS</span>
+            <span class="road-num">02</span>
+            <div class="road-body">
+              <h4>DRAFT THE CHARTER IN THE OPEN</h4>
+              <p>Refine the four articles with the people who actually run the tools.
+              The charter should be boring and unambiguous by the time a lawyer sees it.</p>
+            </div>
+          </li>
+          <li class="road-step scroll-reveal">
+            <span class="road-status px-label">○ NOT STARTED</span>
+            <span class="road-num">03</span>
+            <div class="road-body">
+              <h4>RAISE THE $10,000 SETUP FUND</h4>
+              <p>The <a href="#goal">first goal</a>: enough to incorporate properly —
+              filing fees, legal counsel for the charter, and the compliance basics —
+              through an accountable channel, with every line published.</p>
+            </div>
+          </li>
+          <li class="road-step scroll-reveal">
+            <span class="road-status px-label">○ NOT STARTED</span>
+            <span class="road-num">04</span>
+            <div class="road-body">
+              <h4>INCORPORATE THE ENTITY</h4>
+              <p>Form the legal foundation with the charter baked into its governing
+              documents — structure chosen for permanence, not convenience.</p>
+            </div>
+          </li>
+          <li class="road-step scroll-reveal">
+            <span class="road-status px-label">○ NOT STARTED</span>
+            <span class="road-num">05</span>
+            <div class="road-body">
+              <h4>TRANSFER THE REPOS &amp; MARKS IN TRUST</h4>
+              <p>Move the Athena repositories and marks from a person to the foundation,
+              so the ecosystem no longer has a single point of failure with a pulse.</p>
+            </div>
+          </li>
+          <li class="road-step scroll-reveal">
+            <span class="road-status px-label">○ NOT STARTED</span>
+            <span class="road-num">06</span>
+            <div class="road-body">
+              <h4>OPEN THE BOOKS, FUND THE WORK</h4>
+              <p>Accept ongoing contributions and publish every ledger line: maintainer
+              time, CI runners, release infrastructure, signing certificates. Money in
+              the open, like the code.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ============ plain answers ============ -->
+      <section id="answers" class="section">
+        <div class="section-head">
+          <span class="px-label">PLAIN ANSWERS</span>
+          <span class="px-label dim">FIG. 006 — NO FINE PRINT</span>
+        </div>
+        <dl class="answers">
+          <div class="answer scroll-reveal">
+            <dt>Is the foundation real?</dt>
+            <dd>Not yet. It is a stated intention with a draft charter — no legal entity,
+            no board, no assets. Everything on this page is written in the future tense
+            on purpose.</dd>
+          </div>
+          <div class="answer scroll-reveal">
+            <dt>Can I donate?</dt>
+            <dd>Not yet. The <a href="#goal">first goal is $10,000</a> to fund the
+            foundation's initial setup — but nothing is collected until there is an
+            accountable channel to receive it. When that channel opens, it will be
+            announced here first, and every dollar will get a public ledger line.</dd>
+          </div>
+          <div class="answer scroll-reveal">
+            <dt>How can I help today?</dt>
+            <dd>Run the tools, file sharp issues, send pull requests, tell a friend who
+            still pastes code into a chat window. The strongest argument for the
+            foundation existing is the ecosystem being worth stewarding.</dd>
+          </div>
+          <div class="answer scroll-reveal">
+            <dt>Why announce it before it exists?</dt>
+            <dd>Because commitments made in public are harder to walk back. Publishing
+            the vision first means the foundation, when it arrives, has to match this
+            page — not the other way around.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- ============ closing ============ -->
+      <section class="closing">
+        <svg class="closing-mark spin-slow" viewBox="-110 -110 220 220" aria-hidden="true"><g stroke="currentColor" stroke-linecap="round"><use href="#ast"/></g></svg>
+        <h2>GOOD TOOLS SHOULD<br /><em>OUTLIVE</em> THEIR MAKERS<span class="gold">.</span></h2>
+        <p class="closing-sub">Until the foundation exists, the workshop is the way to help.</p>
+        <a class="btn-solid big" href="https://github.com/luckeyfaraday" target="_blank" rel="noopener">GITHUB.COM/LUCKEYFARADAY&nbsp;↗</a>
+      </section>
+    </main>
+
+    <!-- ============ footer ============ -->
+    <footer class="site-footer">
+      <div class="footer-lockup" aria-hidden="true">
+        <svg class="footer-mark" viewBox="-110 -110 220 220"><g stroke="currentColor" stroke-linecap="round"><use href="#ast"/></g></svg>
+        <svg class="footer-word" viewBox="0 0 420 70" fill="none" role="img" aria-label="ATHENA">
+          <g stroke="currentColor" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" transform="translate(34 8)">
+            <path d="M0 52 L16 10 L32 52"/>
+            <path d="M64 10 H100 M82 10 V52"/>
+            <path d="M132 10 V52 M168 10 V52 M132 31 H168"/>
+            <path d="M204 10 H238 M204 31 H233 M204 52 H240 M204 10 V52"/>
+            <path d="M276 52 V10 L314 52 V10"/>
+            <path d="M348 52 L364 10 L380 52"/>
+          </g>
+        </svg>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <span class="px-label gold">THE ECOSYSTEM</span>
+          <a href="https://luckeysystems.com">LuckeySystems ↗</a>
+          <a href="https://docs.luckeysystems.com">Documentation ↗</a>
+          <a href="https://github.com/luckeyfaraday" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+        <div class="footer-col">
+          <span class="px-label gold">THIS PAGE</span>
+          <a href="#why">The Case for a Steward</a>
+          <a href="#charter">Draft Charter v0.1</a>
+          <a href="#goal">First Goal — $10,000</a>
+          <a href="#road">The Road to Existing</a>
+        </div>
+        <div class="footer-col footer-note">
+          <span class="px-label gold">STATUS</span>
+          <p>The LuckeySystems Foundation is in formation. Nothing here is a legal
+          entity, a solicitation, or a promise of services — it is a vision, published
+          early so it can be held to.</p>
+        </div>
+        <div class="footer-col footer-note">
+          <span class="px-label gold">COLOPHON</span>
+          <p>Set in Bricolage Grotesque, IBM&nbsp;Plex&nbsp;Mono &amp; Silkscreen on
+          forest-green ink. No trackers, no analytics, no cookies — obviously.</p>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span class="px-label">LUCKEYSYSTEMS ✳ BUILDING OSS</span>
+        <span class="px-label gold">STATUS: IN FORMATION</span>
+        <span class="px-label">MIT LICENSE · 2026</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

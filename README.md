@@ -26,6 +26,20 @@ netlify.toml    publishes this directory as-is
 Edit `RAISED_USD` at the top of the goal block in `js/main.js`. The bar, the
 "$X RAISED" line, and the percentage all derive from it.
 
+## Updating crypto wallets
+
+The crypto contribution block currently publishes BTC, ETH, and SOL setup-fund
+wallets, with matching QR images in `assets/`.
+
+When rotating a wallet in `index.html`:
+
+- Replace the address inside `[data-wallet-address]`.
+- Regenerate the matching `assets/crypto-*-qr.png` image.
+- Keep the `[data-wallet-copy]` button enabled only when the visible address is live.
+
+Keep the chain labels explicit. Do not publish a wallet without the matching network
+warning and public-ledger language.
+
 ## Develop
 
 ```bash

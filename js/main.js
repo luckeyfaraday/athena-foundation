@@ -1,4 +1,4 @@
-/* foundation — nav toggle, scroll reveals, goal gauge */
+/* foundation — nav toggle, scroll reveals, goal gauge, wallet copy */
 
 (() => {
   // mobile nav
@@ -64,4 +64,55 @@
       fill.style.width = pct + "%";
     }
   }
+
+  // crypto wallet copy buttons
+  const copyText = (text) => {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+
+    const textarea = document.createElement("textarea");
+    textarea.value = text;
+    textarea.setAttribute("readonly", "");
+    textarea.style.position = "fixed";
+    textarea.style.top = "-9999px";
+    document.body.appendChild(textarea);
+    textarea.select();
+    const copied = document.execCommand("copy");
+    textarea.remove();
+
+    return copied
+      ? Promise.resolve()
+      : Promise.reject(new Error("Clipboard unavailable"));
+  };
+
+  document.querySelectorAll("[data-wallet-copy]").forEach((button) => {
+    const card = button.closest("[data-wallet-card]");
+    const addressEl = card?.querySelector("[data-wallet-address]");
+    const getAddress = () =>
+      (addressEl?.dataset.walletAddress || addressEl?.textContent || "").trim();
+
+    const address = getAddress();
+    const pending = !address || /wallet pending/i.test(address);
+    button.disabled = pending;
+    card?.classList.toggle("is-pending", pending);
+    if (pending) return;
+
+    const initialLabel = button.textContent;
+    button.addEventListener("click", async () => {
+      try {
+        await copyText(getAddress());
+        button.textContent = "COPIED";
+        button.dataset.copyState = "done";
+      } catch {
+        button.textContent = "FAILED";
+        button.dataset.copyState = "error";
+      }
+
+      window.setTimeout(() => {
+        button.textContent = initialLabel;
+        delete button.dataset.copyState;
+      }, 1600);
+    });
+  });
 })();
